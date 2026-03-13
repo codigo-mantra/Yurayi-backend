@@ -35,7 +35,6 @@ ENV/
 *.txt
 *.sqlite3
 # IDE
-temp_auto_push.bat
 .idea/
 *.swp
 *.swo
@@ -60,8 +59,6 @@ coverage.xml
 *.pot
 
 # Local development settings
-.env
-.env.local
 .env.*.local
 
 # Logs
@@ -73,5 +70,7 @@ logs/
 .coverage.*
 coverage.xml
 *.cover
-assets/.gitignore
-temp_interactive_push.bat
+assets/
+
+config.bat
+node_modules
