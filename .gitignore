@@ -36,7 +36,6 @@ ENV/
 *.sqlite3
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 .DS_Store
@@ -60,8 +59,6 @@ coverage.xml
 *.pot
 
 # Local development settings
-.env
-.env.local
 .env.*.local
 
 # Logs
@@ -74,3 +71,5 @@ logs/
 coverage.xml
 *.cover
 assets/
+config.bat
+node_modules
